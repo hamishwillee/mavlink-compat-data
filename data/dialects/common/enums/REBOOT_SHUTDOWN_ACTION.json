@@ -40,6 +40,10 @@
     {
       "name": "REBOOT_SHUTDOWN_ACTION_REBOOT_TO_MASS_STORAGE",
       "value": 5
+    },
+    {
+      "name": "REBOOT_SHUTDOWN_ACTION_REBOOT_TO_ROM_BOOTLOADER",
+      "value": 6
     }
   ]
 }

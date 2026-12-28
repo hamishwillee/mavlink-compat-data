@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../../schema/enum.schema.json",
+  "name": "NAV_CONTROLLER_SPEED_TYPE",
+  "dialect": "common",
+  "compatibility": {
+    "px4": {
+      "default": {
+        "version_added": null,
+        "basis": "unknown"
+      }
+    },
+    "ardupilot": {
+      "default": {
+        "version_added": null,
+        "basis": "unknown"
+      }
+    }
+  },
+  "values": [
+    {
+      "name": "NAV_CONTROLLER_SPEED_TYPE_EQUIVALENT_AIRSPEED",
+      "value": 0
+    },
+    {
+      "name": "NAV_CONTROLLER_SPEED_TYPE_TRUE_AIRSPEED",
+      "value": 1
+    },
+    {
+      "name": "NAV_CONTROLLER_SPEED_TYPE_GROUNDSPEED",
+      "value": 2
+    },
+    {
+      "name": "NAV_CONTROLLER_SPEED_TYPE_SPEED_THROUGH_WATER",
+      "value": 3
+    }
+  ]
+}

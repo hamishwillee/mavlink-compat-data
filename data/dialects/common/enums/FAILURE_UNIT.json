@@ -86,6 +86,10 @@
       "value": 107
     },
     {
+      "name": "FAILURE_UNIT_SYSTEM_WINCH",
+      "value": 108
+    },
+    {
       "name": "FAILURE_UNIT_DATALINK_LTE",
       "value": 150
     },
