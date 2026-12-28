@@ -49,6 +49,34 @@
     {
       "name": "xtrack_error",
       "enumRef": null
+    },
+    {
+      "name": "setpoint_flags",
+      "enumRef": "NAV_CONTROLLER_SETPOINT_FLAGS"
+    },
+    {
+      "name": "speed_type",
+      "enumRef": "NAV_CONTROLLER_SPEED_TYPE"
+    },
+    {
+      "name": "nav_heading",
+      "enumRef": null
+    },
+    {
+      "name": "nav_alt",
+      "enumRef": null
+    },
+    {
+      "name": "nav_speed",
+      "enumRef": null
+    },
+    {
+      "name": "nav_course",
+      "enumRef": null
+    },
+    {
+      "name": "speed_error",
+      "enumRef": null
     }
   ]
 }

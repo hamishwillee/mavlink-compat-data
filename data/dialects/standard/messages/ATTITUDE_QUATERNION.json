@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../../schema/message.schema.json",
+  "name": "ATTITUDE_QUATERNION",
+  "id": 31,
+  "dialect": "standard",
+  "compatibility": {
+    "px4": {
+      "default": {
+        "version_added": null,
+        "basis": "unknown"
+      }
+    },
+    "ardupilot": {
+      "default": {
+        "version_added": null,
+        "basis": "unknown"
+      }
+    }
+  },
+  "fields": [
+    {
+      "name": "time_boot_ms",
+      "enumRef": null
+    },
+    {
+      "name": "q1",
+      "enumRef": null
+    },
+    {
+      "name": "q2",
+      "enumRef": null
+    },
+    {
+      "name": "q3",
+      "enumRef": null
+    },
+    {
+      "name": "q4",
+      "enumRef": null
+    },
+    {
+      "name": "rollspeed",
+      "enumRef": null
+    },
+    {
+      "name": "pitchspeed",
+      "enumRef": null
+    },
+    {
+      "name": "yawspeed",
+      "enumRef": null
+    },
+    {
+      "name": "repr_offset_q",
+      "enumRef": null
+    }
+  ]
+}
